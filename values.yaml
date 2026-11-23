@@ -1,0 +1,6 @@
+deployment:
+  changeCause: "Moving to latest version"
+  replicas: 1
+  imageVersion: "latest"
+service:
+  type: LoadBalancer
