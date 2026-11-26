@@ -1,6 +1,6 @@
 deployment:
-  changeCause: "Moving to latest version"
+  changeCause: "Moving to 1.31.10 version"
   replicas: 1
-  imageVersion: "latest"
+  imageVersion: "1.31.10"
 service:
   type: LoadBalancer
